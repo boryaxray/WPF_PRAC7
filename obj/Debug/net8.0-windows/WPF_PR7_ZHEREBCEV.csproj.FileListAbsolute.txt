@@ -1,0 +1,42 @@
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV_MarkupCompile.cache
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV_MarkupCompile.lref
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.exe
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.deps.json
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.runtimeconfig.json
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.dll
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.pdb
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.g.resources
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.AssemblyInfoInputs.cache
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.AssemblyInfo.cs
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.dll
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\refint\WPF_PR7_ZHEREBCEV.dll
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.pdb
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.genruntimeconfig.cache
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\ref\WPF_PR7_ZHEREBCEV.dll
+C:\Users\st310-08\Documents\zherebce_trpo\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.exe
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.deps.json
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.runtimeconfig.json
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.dll
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\bin\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.pdb
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV_MarkupCompile.cache
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV_MarkupCompile.lref
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.g.resources
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.AssemblyInfoInputs.cache
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.AssemblyInfo.cs
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.csproj.CoreCompileInputs.cache
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.dll
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\refint\WPF_PR7_ZHEREBCEV.dll
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.pdb
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\WPF_PR7_ZHEREBCEV.genruntimeconfig.cache
+C:\Users\alek7\OneDrive\Рабочий стол\WPF_PR7_ZHEREBCEV\obj\Debug\net8.0-windows\ref\WPF_PR7_ZHEREBCEV.dll

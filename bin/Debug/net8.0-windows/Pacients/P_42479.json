@@ -1,0 +1,11 @@
+{
+  "PacientId": "42479",
+  "Name": "Артем",
+  "Lastname": "Калинин",
+  "MiddleName": "А",
+  "Birthday": "01.01.0001",
+  "DayPriem": "01.01.0001",
+  "LastDoctor": 0,
+  "Diagnosis": "Игровая зависимость",
+  "Recomendations": "Не играть"
+}

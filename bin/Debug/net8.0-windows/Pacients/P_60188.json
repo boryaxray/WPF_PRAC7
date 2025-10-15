@@ -1,0 +1,11 @@
+{
+  "PacientId": "60188",
+  "Name": "Роман",
+  "Lastname": "Ляхов",
+  "MiddleName": "А",
+  "Birthday": "01.01.0001",
+  "DayPriem": "01.01.0001",
+  "LastDoctor": 0,
+  "Diagnosis": null,
+  "Recomendations": null
+}
